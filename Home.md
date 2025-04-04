@@ -20,7 +20,7 @@ Tim Bui | Database and Hosting |
 Dheye Algalhan | Backend + API Integration |
 
 
-Tools & Technologies-
+## Tools & Technologies-
 - HTML, CSS, JavaScript, PHP  
 - GitHub for Version Control  
 - MySQL (Database)  
@@ -29,25 +29,25 @@ Tools & Technologies-
 
 
 
-Project Sprints Summary-
-Sprint 1
+## Project Sprints Summary-
+### Sprint 1
 - Created homepage structure
 - Added “Meet the Hosts” section
 - Contact form 
 
-Sprint 2
+### Sprint 2
 - Implemented Google Maps API using “Wayne State” as a sample location  
 - Image collage added to homepage  
 - Payment system implemented using Strategy Pattern
 
-Sprint 3 (In Progress)
+### Sprint 3 (In Progress)
 - Connecting databases to frontend  
 - Adding dynamic bookings and login system  
 - Connecting payment to booking confirmation
 
 
 
-Payment System (Strategy Pattern) -
+## Payment System (Strategy Pattern) -
 - Built using Strategy Design Pattern  
 - Allows user to select between Credit Card and PayPal
 - Future support for Stripe or Apple Pay is possible
@@ -59,14 +59,14 @@ Payment System (Strategy Pattern) -
   - `checkout.php`
 
 
-UML Diagrams Completed-
+## UML Diagrams Completed-
 - Class Diagram  
 - Sequence Diagram for Payment  
 - Use Case Diagram  
 
 
 
-Project Roles & Task Assignments-
+## Project Roles & Task Assignments-
 - Faiza – UI Layout, Repo & Team Coordination, Contact section  
 - Michelle – Payment feature, Meet the Hosts, Google Maps integration  
 - Tim – Database schema + setup  
@@ -74,7 +74,7 @@ Project Roles & Task Assignments-
 
 
 
-What’s Next-
+## What’s Next-
 - Final database + frontend integration  
 - Booking confirmation page  
 - Testing phase  
@@ -82,7 +82,7 @@ What’s Next-
 
 
 
-GitHub Setup-
+## GitHub Setup-
 - All team members created branches  
 - Merged work through Pull Requests
 - Merge Conflicts resolved 

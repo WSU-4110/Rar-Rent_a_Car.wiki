@@ -47,17 +47,6 @@ Dheye Algalhan | Backend + API Integration |
 
 
 
-## Payment System (Strategy Pattern) -
-- Built using Strategy Design Pattern  
-- Allows user to select between Credit Card and PayPal
-- Future support for Stripe or Apple Pay is possible
-- Code Files:
-  - `PaymentStrategy.php`
-  - `CreditCardPayment.php`
-  - `PayPalPayment.php`
-  - `PaymentProcessor.php`
-  - `checkout.php`
-
 
 ## UML Diagrams Completed-
 - Class Diagram  

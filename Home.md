@@ -1,0 +1,1 @@
+Welcome to the official Wiki for RAR - Rent A Car, a full-stack car rental web application developed as part of the CSC4110 Software Engineering course.

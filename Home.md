@@ -1,7 +1,5 @@
 # Welcome 
 
-RAR - Rent A Car Project Wiki
-
 Welcome to the Rar-Rent-a-Car Project Wiki!
 
 This project is part of Wayne State University’s CSC4110 Software Engineering course. We are developing a full-stack car rental web application that allows users to browse available cars, manage bookings, and handle payments in a secure and user-friendly environment.

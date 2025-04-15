@@ -1,6 +1,20 @@
-# RAR - Rent A Car Project Wiki
+# Welcome 
 
-Welcome to the official Wiki for **RAR - Rent A Car**, a full-stack car rental web application developed as part of the CSC4110 Software Engineering course.
+RAR - Rent A Car Project Wiki
+
+Welcome to the Rar-Rent-a-Car Project Wiki!
+
+This project is part of Wayne State University’s CSC4110 Software Engineering course. We are developing a full-stack car rental web application that allows users to browse available cars, manage bookings, and handle payments in a secure and user-friendly environment.
+
+## Team Members
+
+Michelle Williams — Frontend Developer, Wiki Organizer
+
+Faiza Laskar — Backend Developer, Bug Tracker
+
+Dheye Algalhan — Database & PHP Script Developer
+
+Tim Bui — ReadMe Author, Frontend Support
 
 
 ## Project Overview-
@@ -12,14 +26,6 @@ RAR is a rental platform allowing users to:
 
 
 
-## Team Members-
-Name | Role |
-Faiza Laskar | Team Lead |
-Michelle Williams | Frontend + Payment Integration |
-Tim Bui | Database and Hosting |
-Dheye Algalhan | Backend + API Integration |
-
-
 ## Tools & Technologies-
 - HTML, CSS, JavaScript, PHP  
 - GitHub for Version Control  
@@ -29,45 +35,10 @@ Dheye Algalhan | Backend + API Integration |
 
 
 
-## Project Sprints Summary-
-### Sprint 1
-- Created homepage structure
-- Added “Meet the Hosts” section
-- Contact form 
-
-### Sprint 2
-- Implemented Google Maps API using “Wayne State” as a sample location  
-- Image collage added to homepage  
-- Payment system implemented using Strategy Pattern
-
-### Sprint 3 (In Progress)
-- Connecting databases to frontend  
-- Adding dynamic bookings and login system  
-- Connecting payment to booking confirmation
-
-
-
-
 ## UML Diagrams Completed-
 - Class Diagram  
 - Sequence Diagram for Payment  
 - Use Case Diagram  
-
-
-
-## Project Roles & Task Assignments-
-- Faiza – UI Layout, Repo & Team Coordination, Contact section  
-- Michelle – Payment feature, Meet the Hosts, Google Maps integration  
-- Tim – Database schema + setup  
-- Dheye –  Backend logic  
-
-
-
-## What’s Next-
-- Final database + frontend integration  
-- Booking confirmation page  
-- Testing phase  
-- Deployment or ZIP packaging for grading
 
 
 

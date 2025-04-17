@@ -15,7 +15,7 @@ Dheye Algalhan — Database & PHP Script Developer
 Tim Bui — ReadMe Author, Frontend Support
 
 
-## Project Overview-
+## Project Overview
 RAR is a rental platform allowing users to:
 - Browse available cars for rent
 - Create user accounts
@@ -24,7 +24,7 @@ RAR is a rental platform allowing users to:
 
 
 
-## Tools & Technologies-
+## Tools & Technologies
 - HTML, CSS, JavaScript, PHP  
 - GitHub for Version Control  
 - MySQL (Database)  
@@ -33,14 +33,14 @@ RAR is a rental platform allowing users to:
 
 
 
-## UML Diagrams Completed-
+## UML Diagrams Completed
 - Class Diagram  
 - Sequence Diagram for Payment  
 - Use Case Diagram  
 
 
 
-## GitHub Setup-
+## GitHub Setup
 - All team members created branches  
 - Merged work through Pull Requests
 - Merge Conflicts resolved 
